@@ -2610,8 +2610,5 @@ print("\n🔎 Confusion Matrix:\n", confusion_matrix(y_test, y_pred))
 
 **Conclusion:**  
 Tuning the individual classifiers (Logistic Regression and SVC) improved **recall for the negative class**, making the model less biased toward neutral. Positive sentiment performance is moderate, while neutral remains strong.  
-Next steps could include:
-- Further threshold optimization per class.  
-- Feature engineering (e.g., combining char- and word-level n-grams).  
-- Addressing class imbalance to improve negative and positive precision.
+
 
